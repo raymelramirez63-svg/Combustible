@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 100" role="img" aria-label="Sin imagen">
+  <rect width="190" height="100" fill="#eef3ee"/>
+  <g fill="none" stroke="#9db59a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M40 62V42h42v20M82 50h22l10 10v2"/>
+    <circle cx="56" cy="64" r="6"/><circle cx="102" cy="64" r="6"/>
+  </g>
+  <text x="95" y="88" font-family="sans-serif" font-size="11" fill="#7f947c" text-anchor="middle">Sin imagen</text>
+</svg>
